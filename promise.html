@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Promise | For Neha</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <style>
+        .promise-card {
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+        }
+        .promise-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .ring {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div id="vanta-bg" class="min-h-screen">
+        <nav class="bg-pink-500 py-4 shadow-lg">
+            <div class="container mx-auto px-4 flex justify-between items-center">
+                <a href="index.html" class="text-white font-bold text-xl flex items-center">
+                    <i data-feather="heart" class="mr-2"></i> For Neha
+                </a>
+                <div class="flex space-x-4">
+                    <a href="index.html" class="text-white hover:text-purple-200 transition">Home</a>
+                    <a href="reasons.html" class="text-white hover:text-purple-200 transition">Reasons</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mx-auto px-4 py-20">
+            <div class="text-center mb-20" data-aos="fade-down">
+                <div class="ring inline-block p-4 rounded-full border-4 border-pink-400 border-opacity-50 mb-6">
+                    <div class="w-24 h-24 bg-pink-500 rounded-full flex items-center justify-center mx-auto shadow-lg">
+                        <i data-feather="heart" class="text-white w-12 h-12"></i>
+                    </div>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">My Promise to You</h1>
+                <p class="text-xl text-pink-100 max-w-2xl mx-auto">These are the vows I make to you, today and always</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Promise 1 -->
+                <div class="promise-card rounded-xl p-8 shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-pink-500 mb-4">
+                        <i data-feather="shield" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-700 mb-4">To Protect You</h3>
+                    <p class="text-gray-700">I promise to be your safe haven, to protect your heart and stand by you through all of life's challenges.</p>
+                </div>
+
+                <!-- Promise 2 -->
+                <div class="promise-card rounded-xl p-8 shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-pink-500 mb-4">
+                        <i data-feather="smile" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-700 mb-4">To Make You Happy</h3>
+                    <p class="text-gray-700">I vow to do everything in my power to bring joy to your life and make you smile every single day.</p>
+                </div>
+
+                <!-- Promise 3 -->
+                <div class="promise-card rounded-xl p-8 shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-pink-500 mb-4">
+                        <i data-feather="list" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-700 mb-4">To Listen</h3>
+                    <p class="text-gray-700">I promise to always lend an ear, to truly hear you and understand your thoughts, dreams, and concerns.</p>
+                </div>
+
+                <!-- Promise 4 -->
+                <div class="promise-card rounded-xl p-8 shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-pink-500 mb-4">
+                        <i data-feather="star" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-700 mb-4">To Cherish You</h3>
+                    <p class="text-gray-700">I vow to never take you for granted, to appreciate you every day and show you how special you are to me.</p>
+                </div>
+
+                <!-- Promise 5 -->
+                <div class="promise-card rounded-xl p-8 shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-pink-500 mb-4">
+                        <i data-feather="compass" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-700 mb-4">To Grow With You</h3>
+                    <p class="text-gray-700">I promise to evolve alongside you, to support your growth and embrace the changes life brings our way.</p>
+                </div>
+
+                <!-- Promise 6 -->
+                <div class="promise-card rounded-xl p-8 shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-pink-500 mb-4">
+                        <i data-feather="clock" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-700 mb-4">Forever Yours</h3>
+                    <p class="text-gray-700">I vow to love you today, tomorrow, and for all the days of my life. My heart belongs to you, Neha.</p>
+                </div>
+            </div>
+
+            <div class="mt-20 text-center" data-aos="zoom-in">
+                <div class="max-w-2xl mx-auto bg-white bg-opacity-90 rounded-xl p-8 shadow-lg">
+                    <h2 class="text-2xl font-bold text-purple-700 mb-6">My Eternal Vow</h2>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Neha, my love for you is boundless. I promise to be your partner in every sense of the word - 
+                        to laugh with you in joy, to comfort you in sorrow, to dream with you in hope, and to build 
+                        with you in love. No matter what life brings, I will stand by your side, faithful and true, 
+                        from this day forward.
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="index.html" class="px-6 py-2 bg-purple-500 hover:bg-purple-600 text-white rounded-full transition">
+                            Back Home
+                        </a>
+                        <a href="reasons.html" class="px-6 py-2 bg-pink-500 hover:bg-pink-600 text-white rounded-full transition">
+                            Reasons I Love You
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        VANTA.WAVES({
+            el: "#vanta-bg",
+            color: 0xffb6c1,
+            waveHeight: 20,
+            shininess: 50,
+            waveSpeed: 0.5,
+            zoom: 0.8
+        });
+        
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        feather.replace();
+        
+        // Floating hearts in the background
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.className = 'text-pink-300 text-xl absolute opacity-70';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = -50 + 'px';
+            heart.style.animation = `float ${Math.random() * 10 + 10}s linear forwards`;
+            heart.style.fontSize = `${Math.random() * 20 + 10}px`;
+            
+            document.getElementById('vanta-bg').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 15000);
+        }
+        
+        setInterval(createFloatingHeart, 1000);
+        
+        // Add animation for floating hearts
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes float {
+                to {
+                    transform: translateY(100vh) rotate(360deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
